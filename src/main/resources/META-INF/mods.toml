@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="swarmskin"
+version="${file.jarVersion}"
+displayName="Swarm Skin"
+description='''
+Tu cuerpo se deshace en un enjambre de vóxeles hechos con los pixeles de tu skin.
+V = activar, J = transferencia, G = slime trepador, B = disfraz de bloque, clic derecho a un mob = disfraz de mob.
+'''
+
+[[dependencies.swarmskin]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.swarmskin]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5]"
+    ordering="NONE"
+    side="BOTH"
